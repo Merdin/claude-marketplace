@@ -1,6 +1,6 @@
 {
    "name": "arabic",
-   "description": "Practise Arabic words with an AI that quizzes you from your own word list",
+   "description": "Practise Arabic words with an AI that quizzes you from a built-in word list",
    "author": {
       "name": "Merdin Kahrimanovic"
    }
