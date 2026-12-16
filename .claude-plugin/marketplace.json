@@ -1,14 +1,10 @@
 {
   "name": "merdin",
-  "description": "Skills for requirement specifications and for practising Arabic.",
+  "description": "Skills for practising Arabic.",
   "owner": {
     "name": "Merdin"
   },
   "plugins": [
-    {
-      "name": "specs",
-      "source": "./plugins/specs"
-    },
     {
       "name": "arabic",
       "source": "./plugins/arabic"
