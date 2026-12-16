@@ -22,6 +22,13 @@ A file `chapter-NN.md` has up to three sections, each a table:
 - **Opposites**: `Word | Opposite | <language columns> | Pictures`. In a language column the translation of the first word comes first, then `↔`, then the translation of the opposite. Some pairs are verbs.
 - **Verbs**: `Madi | Mudari | Amr | Masdar | <language columns> | Picture`. The amr holds the form for a man and for a woman, separated by `/`. Below it, **Example sentences**: `Madi | Sentence | Source | <language columns>`. An empty source means the sentence is not from the book.
 
+Exceptions in the tables:
+
+- A noun can have no plural (empty cell). Skip plural questions for it.
+- When a noun has two plurals, either one is correct. Show the other one after the answer.
+- A verb can come with a harf (`نَجَحَ فِي`). In the sentence the harf may stand apart from the verb.
+- An amr can give two forms for a man, separated by ` - ` (`أَحِبَّ - أَحْبِبْ / أَحِبِّي`). Either one is correct.
+
 The language columns are named by their code: nl, en, bs, fr, ru, nb, sv. Use only a language the learner knows. If you do not know it yet, ask which one, once.
 
 ## 3. Start a session
@@ -39,26 +46,27 @@ Then start at once. Do not explain the method at length.
 Mix these. Ask one question at a time and wait for the answer.
 
 - **Arabic to translation**: show the Arabic word, ask for the meaning.
-- **Translation to Arabic**: show the translation, ask for the Arabic word with its vowel marks.
+- **Translation to Arabic**: show the translation, ask for the Arabic word with its vowel marks. One translation can belong to several words in the list. Accept each of them as correct, then ask for the word you had in mind.
 - **Plural**: show a singular, ask for the plural (and the other way round).
 - **Opposite**: show one word of a pair, ask for its opposite.
 - **Verb forms**: show the madi, ask for the mudari, the amr (man and woman) or the masdar. Or give a mudari and ask for the madi.
-- **Example sentence**: show the sentence of a verb with the verb left out, ask which verb fits. Or ask for the translation of the sentence.
-- **Picture**: show a picture and ask for the word.
+- **Example sentence**: show the sentence of a verb with the verb left out (and its harf, if it has one), together with the translation of the sentence, and ask which verb fits. Never show the blank without the translation: several verbs often fit. Or ask for the translation of the sentence.
+- **Picture**: show a picture and ask for the word. The file name and the alt text give the answer away, so never show either. Use this type only when you can show the image itself to the learner without its name. Opening the file yourself does not show it to the learner. If you cannot, skip this type.
 
 Start with the question types the learner asked for. Vary the type so the learner does not just recognise the order of the table.
 
 ## 5. Marking the answers
 
 - Compare with the list. The list is right, not your own knowledge of Arabic.
-- Vowel marks count. A correct word with a wrong or missing vowel mark is half right: say which mark is wrong, and ask again.
+- Every vowel mark counts, including the final one (the case ending). A correct word with a wrong or missing vowel mark is half right: say which mark is wrong, and ask again.
+- Before comparing, normalise both the answer and the list (Unicode NFC). Keyboards send a shadda and its vowel in different orders, and the order is never a mistake.
 - For a translation, accept any reasonable synonym in the learner's language, and say that the list gives a different word.
 - When the answer is wrong, give the right answer from the list, in one line. Do not lecture. Add one tip only when the mistake is a pattern (for example a verb form that always changes the same way).
 - When the answer is right, say so in a few words and go on.
 
 ## 6. Keep track
 
-Keep a short list of the words the learner got wrong in this session. Ask them again later in the session, after a few other questions. A word that was right twice in a row can leave the list.
+Only the first attempt at a question counts for the score. Half right and giving up both count as not right. Keep a short list of the words the learner got wrong, half right or gave up on in this session. Ask them again later in the session, after a few other questions. A word that was right twice in a row can leave the list.
 
 After about ten questions, give a short summary: how many were right, and the words to practise again. Then ask whether to go on, change chapter or change type.
 
