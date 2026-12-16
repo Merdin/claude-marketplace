@@ -16,7 +16,7 @@ Talk in the language the learner writes in.
 
 ## 2. Load
 
-Read the files of the chosen chapters, and only those. Then answer with one short message and nothing else, for example:
+Read the word files of the chosen chapters and their summaries in `summaries/chapter-NN.md` in the base directory of this skill. Read only those. Then answer with one short message and nothing else, for example:
 
 > Hoofdstuk 7 geladen: X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
 
@@ -30,3 +30,4 @@ Do what the learner asks with the loaded words, for the rest of the conversation
 - Prefer words from the loaded chapters. When you use a word that is not in them, mark it as from outside the list.
 - The list is right, not your own knowledge of Arabic. If you think a word in the list is wrong, say so once and let the learner decide.
 - Never change the word list.
+- A summary tells what the reading text of the chapter is about. It is not the text of the book. Never present it, or Arabic you write from it, as a quote from the book. When the learner asks for the exact text or for a detail the summary does not have, say so and ask them to paste or photograph the page.
