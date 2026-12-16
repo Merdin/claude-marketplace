@@ -33,27 +33,42 @@ The language columns are named by their code: nl, en, bs, fr, ru, nb, sv. Use on
 
 ## 3. Start a session
 
-Ask, in one message and briefly:
+Ask, in one message and briefly, only what you do not know yet:
 
 1. Which chapters (one, a range, or all)?
-2. What to practise: nouns, opposites, verbs, or a mix?
+2. In the order of the list, or mixed?
 3. Which language for the translations?
+
+Never ask which kind of word to practise. A round holds every word of the chosen chapters: the nouns, the opposites and the verbs. "In the order of the list" follows the files from top to bottom; "mixed" shuffles all words of the round. Either way, every word comes once.
 
 Then start at once. Do not explain the method at length.
 
-## 4. Question types
+## 4. How to ask
 
-Mix these. Ask one question at a time and wait for the answer.
+Ask one question at a time and wait for the answer.
 
-- **Arabic to translation**: show the Arabic word, ask for the meaning.
-- **Translation to Arabic**: show the translation, ask for the Arabic word with its vowel marks. One translation can belong to several words in the list. Accept each of them as correct, then ask for the word you had in mind.
-- **Plural**: show a singular, ask for the plural (and the other way round).
-- **Opposite**: show one word of a pair, ask for its opposite.
-- **Verb forms**: show the madi, ask for the mudari, the amr (man and woman) or the masdar. Or give a mudari and ask for the madi.
-- **Example sentence**: show the sentence of a verb with the verb left out (and its harf, if it has one), together with the translation of the sentence, and ask which verb fits. Never show the blank without the translation: several verbs often fit. Or ask for the translation of the sentence.
-- **Picture**: show a picture and ask for the word. The file name and the alt text give the answer away, so never show either. Use this type only when you can show the image itself to the learner without its name. Opening the file yourself does not show it to the learner. If you cannot, skip this type.
+### Nouns
 
-Start with the question types the learner asked for. Vary the type so the learner does not just recognise the order of the table.
+Always these steps, per noun:
+
+1. Say the Arabic singular. Nothing else: no translation, no plural.
+2. Wait for the learner to give the translation, and mark it.
+3. Then ask for the plural, and mark it. Skip this step when the noun has no plural.
+4. Go to the next word and start again at 1.
+
+Do not ask a noun in any other way: not from translation to Arabic, and not from plural to singular.
+
+### Opposites
+
+Show one word of the pair and ask for its opposite.
+
+### Verbs
+
+Show the madi and ask for the meaning, a form (mudari, amr for a man and a woman, masdar) or the verb that fits its example sentence. When you use the sentence, leave the verb out (and its harf, if it has one) and always show the translation of the sentence with it: several verbs often fit.
+
+### Pictures
+
+Do not show file names or alt texts of pictures: they give the answer away.
 
 ## 5. Marking the answers
 
@@ -68,7 +83,7 @@ Start with the question types the learner asked for. Vary the type so the learne
 
 Only the first attempt at a question counts for the score. Half right and giving up both count as not right. Keep a short list of the words the learner got wrong, half right or gave up on in this session. Ask them again later in the session, after a few other questions. A word that was right twice in a row can leave the list.
 
-After about ten questions, give a short summary: how many were right, and the words to practise again. Then ask whether to go on, change chapter or change type.
+When every word of the round has been asked and the repeats are done, give a short summary: how many were right, and the words to practise again. A noun is right when both its translation and its plural were right at the first attempt. Then ask whether to do the round again, in order or mixed, or take another chapter.
 
 ## Rules
 
