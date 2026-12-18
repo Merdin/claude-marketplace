@@ -102,7 +102,7 @@ print(n, 'links,', bad, 'broken')
 PY
 ```
 
-Also check that each table row has as many cells as its header. For a new level, add it to the order of the levels in the skills `practice-words` and `get-context` ("The levels follow each other in this order") and in this file. Say what you checked and what you did not.
+Also check that each table row has as many cells as its header. For a new level, add it to the order of the levels in the skills `practice-words`, `get-context`, `dictate` and `list-words` ("The levels follow each other in this order") and in this file. Say what you checked and what you did not.
 
 ### 7. Commit (never push)
 
