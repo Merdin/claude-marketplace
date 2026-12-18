@@ -120,6 +120,10 @@ Pictures go in the commit of their group. No agent attribution, no `Co-Authored-
 
 Two or three lines: what was added (the text yes or no, counts per type), which words have no picture, which words are not in the text, what you did not check, and that nothing is pushed.
 
+## Speaking with a microphone
+
+The learner may answer by voice. A spoken "ja", "goed" or "akkoord" is a go. Vowel marks cannot be checked by ear in a transcript: when the learner checks a transcription by voice, ask them to name the words that are wrong and how, and never take a transcript without vowel marks as a correction of the marks. Photos and the final check of the vowel marks still need the screen; say so when the learner seems to have no screen.
+
 ## Do not
 
 - Do not delete or reorder existing words, groups or pictures.
