@@ -17,8 +17,8 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | سَمَاءٌ | سَمَاوَاتٌ | hemel / hemelen | sky / skies | nebo / nebesa | ciel / cieux | небо / небеса | himmel / himler | himmel / himlar | ![sky](../pictures/book/sky.jpg) |
 | كَبْشٌ | كِبَاشٌ | ram / rammen | ram / rams | ovan / ovnovi | bélier / béliers | баран / бараны | vær / værer | bagge / baggar | ![ram](../pictures/book/ram.jpg) |
 | لَحْمٌ | لُحُومٌ | vlees / vleessoorten | meat / kinds of meat | meso / vrste mesa | viande / viandes | мясо / виды мяса | kjøtt / kjøttslag | kött / köttsorter | ![meat](../pictures/book/meat.jpg) |
-| فَقِيرٌ | فُقَرَاءُ | arm / armen | poor / poor people | siromašan / siromasi | pauvre / pauvres | бедный / бедняки | fattig / fattige | fattig / fattiga | ![poor-man](../pictures/book/poor-man.jpg) |
-| غَنِيٌّ | أَغْنِيَاءُ | rijk / rijken | rich / rich people | bogat / bogataši | riche / riches | богатый / богачи | rik / rike | rik / rika | ![rich-man](../pictures/book/rich-man.jpg) |
+| فَقِيرٌ | فُقَرَاءُ | arme / armen | poor / poor people | siromašan / siromasi | pauvre / pauvres | бедный / бедняки | fattig / fattige | fattig / fattiga | ![poor-man](../pictures/book/poor-man.jpg) |
+| غَنِيٌّ | أَغْنِيَاءُ | rijke / rijken | rich / rich people | bogat / bogataši | riche / riches | богатый / богачи | rik / rike | rik / rika | ![rich-man](../pictures/book/rich-man.jpg) |
 | زَمَنٌ | أَزْمَانٌ | tijd / tijden | time / times | vrijeme / vremena | temps / temps | время / времена | tid / tider | tid / tider | ![time-clock](../pictures/book/time-clock.jpg) |
 | عَجِيبَةٌ | عَجَائِبُ | wonder / wonderen | wonder / wonders | čudo / čuda | merveille / merveilles | чудо / чудеса | under / under | under / under | ![wonders](../pictures/book/wonders.jpg) |
 | قِصَّةٌ | قِصَصٌ | verhaal / verhalen | story / stories | priča / priče | récit / récits | рассказ / рассказы | fortelling / fortellinger | berättelse / berättelser | ![story](../pictures/book/story.jpg) |
@@ -30,7 +30,7 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | مَلَكٌ | مَلَائِكَةٌ | engel / engelen | angel / angels | melek / meleci | ange / anges | ангел / ангелы | engel / engler | ängel / änglar |  |
 | مُسْلِمٌ | مُسْلِمُونَ / مُسْلِمِينَ | moslim / moslims | Muslim / Muslims | musliman / muslimani | musulman / musulmans | мусульманин / мусульмане | muslim / muslimer | muslim / muslimer |  |
 | اِبْتِلَاءٌ | اِبْتِلَاءَاتٌ | beproeving / beproevingen | trial / trials | iskušenje / iskušenja | épreuve / épreuves | испытание / испытания | prøvelse / prøvelser | prövning / prövningar |  |
-| أَمْرٌ | أُمُورٌ | bevel / zaken | command / matters | naredba / stvari | ordre / affaires | приказ / дела | befaling / saker | befallning / saker |  |
+| أَمْرٌ | أُمُورٌ | zaak / zaken | matter / matters | stvar / stvari | affaire / affaires | дело / дела | sak / saker | sak / saker |  |
 
 ## Opposites
 
@@ -54,7 +54,7 @@ Each row is one pair. In the language columns the translation of the first word 
 | رَأَى | يَرَى | رَ / رَيْ | رُؤْيَا | hij zag (in een droom) | he saw (in a dream) | vidio je (u snu) | il a vu (en rêve) | он увидел (во сне) | han så (i en drøm) | han såg (i en dröm) | ![see-dream](../pictures/book/see-dream.jpg) |
 | حَكَى | يَحْكِي | اِحْكِ / اِحْكِي | حِكَايَةً | hij vertelde | he told | ispričao je | il a raconté | он рассказал | han fortalte | han berättade | ![story](../pictures/book/story.jpg) |
 | رَمَى | يَرْمِي | اِرْمِ / اِرْمِي | رَمْيًا | hij gooide | he threw | bacio je | il a lancé | он бросил | han kastet | han kastade | ![throw-stones](../pictures/book/throw-stones.jpg) |
-| فَدَى | يَفْدِي | اِفْدِ / اِفْدِي | فِدَاءً | hij offerde zich op | he sacrificed himself | žrtvovao se | il s'est sacrifié | он пожертвовал собой | han ofret seg | han offrade sig | ![sacrifice-redeem](../pictures/book/sacrifice-redeem.jpg) |
+| فَدَى | يَفْدِي | اِفْدِ / اِفْدِي | فِدَاءً | hij kocht vrij | he ransomed | otkupio je | il a racheté | он выкупил | han løste ut | han löste ut | ![sacrifice-redeem](../pictures/book/sacrifice-redeem.jpg) |
 | تَرَكَ | يَتْرُكُ | اُتْرُكْ / اُتْرُكِي | تَرْكًا | hij liet achter | he left behind | ostavio je | il a laissé | он оставил | han etterlot | han lämnade kvar | ![leave-pen](../pictures/book/leave-pen.jpg) |
 | عَلِمَ | يَعْلَمُ | اِعْلَمْ / اِعْلَمِي | عِلْمًا | hij wist | he knew | znao je | il savait | он знал | han visste | han visste | ![know-idea](../pictures/book/know-idea.jpg) |
 | قَالَ | يَقُولُ | قُلْ / قُولِي | قَوْلًا | hij zei | he said | rekao je | il a dit | он сказал | han sa | han sade | ![say-speak](../pictures/book/say-speak.jpg) |
@@ -87,7 +87,7 @@ Source is the page of the book text the sentence comes from; empty means an own 
 | قَالَ | قَالَ مَحْمُودٌ لِأَحْمَدَ |  | Mahmoed zei tegen Ahmed. | Mahmoud said to Ahmad. | Mahmud je rekao Ahmedu. | Mahmoud a dit à Ahmad. | Махмуд сказал Ахмаду. | Mahmud sa til Ahmad. | Mahmud sade till Ahmad. |
 | مَاتَ | مَاتَ الْفَقِيرُ |  | De arme man stierf. | The poor man died. | Siromah je umro. | Le pauvre est mort. | Бедняк умер. | Den fattige mannen døde. | Den fattige mannen dog. |
 | أَمْسَكَ | أَمْسَكَ بِسِكِّينٍ حَادَّةٍ | chapter 19, page 228 | Hij hield een scherp mes vast. | He held a sharp knife. | Držao je oštar nož. | Il a tenu un couteau tranchant. | Он держал острый нож. | Han holdt en skarp kniv. | Han höll en vass kniv. |
-| أَحَبَّ | أَحَبَّ إِبْرَاهِيمُ اِبْنَهُ كَثِيرًا |  | Ibrahim hield veel van zijn zoon. | Ibrahim loved his son very much. | Ibrahim je mnogo volio svog sina. | Ibrahim aimait beaucoup son fils. | Ибрахим очень любил своего сына. | Ibrahim elsket sønnen sin høyt. | Ibrahim älskade sin son mycket. |
+| أَحَبَّ | أَحَبَّ إِبْرَاهِيمُ ابْنَهُ كَثِيرًا |  | Ibrahim hield veel van zijn zoon. | Ibrahim loved his son very much. | Ibrahim je mnogo volio svog sina. | Ibrahim aimait beaucoup son fils. | Ибрахим очень любил своего сына. | Ibrahim elsket sønnen sin høyt. | Ibrahim älskade sin son mycket. |
 | كَرِهَ | كَرِهَ مَحْمُودٌ الدَّوَاءَ |  | Mahmoed hield niet van de medicijnen. | Mahmoud disliked the medicine. | Mahmud je mrzio lijek. | Mahmoud détestait le médicament. | Махмуд не любил лекарство. | Mahmud likte ikke medisinen. | Mahmud tyckte inte om medicinen. |
 | صَعِدَ | صَعِدَ مَحْمُودٌ الْجَبَلَ |  | Mahmoed ging de berg op. | Mahmoud went up the mountain. | Mahmud se popeo na planinu. | Mahmoud est monté sur la montagne. | Махмуд поднялся на гору. | Mahmud gikk opp på fjellet. | Mahmud gick upp på berget. |
 | نَجَحَ فِي | نَجَحَ إِبْرَاهِيمُ فِي الِامْتِحَانِ |  | Ibrahim slaagde voor de proef. | Ibrahim passed the test. | Ibrahim je uspio na ispitu. | Ibrahim a réussi l'épreuve. | Ибрахим выдержал испытание. | Ibrahim besto prøven. | Ibrahim klarade prövningen. |
