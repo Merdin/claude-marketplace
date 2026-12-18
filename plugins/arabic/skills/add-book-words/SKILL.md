@@ -27,7 +27,7 @@ Copy the layout of an existing chapter, for example `../../levels/tamhidi/words/
 - Below the verbs: `### Example sentences`, a table `Madi | Sentence | Source | <languages>`. The source is `chapter N, page P` or empty for an own sentence.
 - Keep the order of the book. Where a page has two tables, the right one comes first.
 - Copy the vowel marks exactly as printed. Leave out pencil notes of the learner, except a plural that only exists as a pencil note, when the learner says so.
-- A word that is already in the list is reused, not added twice: search the files of the level before you add (`grep`).
+- A word may appear in more than one chapter, also in the same level (a word of chapter 1 may come back in chapter 20). Add it to the chapter of the photos even when it is in the list already. Its meaning follows the reading text of that chapter, so it can differ from the earlier one.
 
 ## Steps
 

@@ -41,7 +41,7 @@ Ask, in one message and briefly, only what you do not know yet:
 3. How to practise the nouns: from Arabic (you say the Arabic, they give the translation and then the plural) or to Arabic (you say the translation, they give the Arabic singular and plural)?
 4. Which language for the translations?
 
-Never ask which kind of word to practise. A round holds every word of the chosen chapters: the nouns, the opposites and the verbs. "In the order of the list" follows the files from top to bottom; "mixed" shuffles all words of the round. Either way, every word comes once.
+Never ask which kind of word to practise. A round holds every word of the chosen chapters: the nouns, the opposites and the verbs. "In the order of the list" follows the files from top to bottom; "mixed" shuffles all words of the round. Either way, every row of the files comes once. A word that is in two chosen chapters is a row in each, so it is asked once for each chapter; do not skip it or merge the two.
 
 Then start at once. Do not explain the method at length.
 
