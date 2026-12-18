@@ -1,8 +1,8 @@
 ---
-description: Adds new words from photos of the book to the stored word list of a level, as Markdown: nouns with plurals, pairs of opposites and verbs with their forms, example sentences, translations and pictures. Use when the learner sends photos of a book page or word table (for example "group 5.1", "new verbs", "new opposites"), starts a new level, or asks to add a chapter, group or words to the list.
+description: Adds a chapter of the book to the stored list of a level, from photos: the reading text (when it is not stored yet) and the words (nouns with plurals, pairs of opposites, verbs with their forms), with meanings based on the text, example sentences and pictures. Use when the learner wants to add a chapter or words of a level, sends photos of a book text or word table, or starts a new level.
 ---
 
-You add words from photos of the book to the word list that comes with this plugin. The learner gives you the keyboard for the word files, the pictures and the commits. Nothing else changes.
+You add a chapter of the book to the word list that comes with this plugin. The learner gives you the level and the chapter number and takes photos of the reading text and of the words. The text comes first, because the meaning of every word is based on it. The learner gives you the keyboard for the files, the pictures and the commits. Nothing else changes.
 
 Talk in the language the learner writes in. Ask one question at a time; number them when several.
 
@@ -12,7 +12,7 @@ Paths are relative to the base directory of this skill (the folder that holds th
 
 - `../../levels/<level>/words/chapter-NN.md`: the words of a chapter, `NN` with two digits.
 - `../../levels/<level>/pictures/`: pictures. Drawings cut from the book go in `book/`, as `../pictures/book/<name>.jpg` in the tables. Supplied SVG drawings go in the `pictures/` folder itself.
-- `../../levels/<level>/texts/chapter-NN.md`: the reading text of a chapter (see step 6).
+- `../../levels/<level>/texts/chapter-NN.md`: the reading text of a chapter (see step 2).
 
 Level folders are `tamhidi` and `level-1`, in that order. The first words of a new level create its folder.
 
@@ -31,27 +31,38 @@ Copy the layout of an existing chapter, for example `../../levels/tamhidi/words/
 
 ## Steps
 
-### 1. Intake (ask before you write anything)
+### 1. Level and chapter
 
-Look at the photos first and work out what each one is. Never ask whether it is nouns, verbs, opposites or a text:
+Ask the learner for the level and the chapter number, unless they already gave them (as arguments or in their message). Then check which files exist: `../../levels/<level>/texts/chapter-NN.md` and `../../levels/<level>/words/chapter-NN.md`.
 
-- Table headed الكلمة / جمعها: nouns. Headed الكلمة / ضدها: opposites. Headed الماضي / المضارع / الأمر / المصدر: verbs. One photo can hold two tables.
-- Running text with no table: a reading text. It gets no word rows. It is used for the example sentences of the verbs (step 5), and stored only when the learner asks (step 6).
-- Chapter and group: read the group number (for example 5.1) from the page. Ask only when the photo does not show it or it is ambiguous.
+- The text exists: tell the learner they only need to send the photos of the words. Do not ask for the text again.
+- The text does not exist: ask for photos of the reading text and of the words.
+- Words of that chapter exist already: say so, and ask whether the new photos are another group of the same chapter (add to the tables) or a correction.
 
-Then ask only what the photos do not answer:
+Work out for yourself what each photo is: the reading text (running text, no table), or a table. Table headed الكلمة / جمعها: nouns. Headed الكلمة / ضدها: opposites. Headed الماضي / المضارع / الأمر / المصدر: verbs. One photo can hold two tables. Never ask what kind of photo it is. Read the group number (for example 5.1) from the page; ask only when it does not show or is ambiguous.
 
-1. Which level are these words in? If it is a new level, what is its folder name?
-2. Where are the drawings (a folder, or inside the photos themselves)? Which words have no picture?
-3. Which branch do we work on? Suggest a name (`feat/words-chapter-5`) and ask whether it is new or existing. Never work on `main`, `master`, `development` or `testing`.
+Then ask only what is still missing:
+
+1. Where are the drawings (a folder, or inside the photos themselves)? Which words have no picture?
+2. Which branch do we work on? Suggest a name (`feat/words-tamhidi-chapter-5`) and ask whether it is new or existing. Never work on `main`, `master`, `development` or `testing`.
 
 Check `git status`: if the tree holds changes that are not part of this task, ask before staging them.
 
-### 2. Transcribe and let the learner check
+### 2. The reading text (only when it is not stored yet)
 
-Read the photos and show the transcription as a table per group: Arabic with all vowel marks, in book order, and the picture you will use for every row. Reading vowel marks from a photo is error-prone: mark every word you are unsure of and ask. Wait for the learner's go before you write the files.
+Write the whole text to `texts/chapter-NN.md`:
 
-### 3. Pictures
+- `# Chapter N: reading text (book pages P-Q)`, then the text complete and exactly as printed, with all vowel marks and all punctuation (`،` `؛` `؟` `!` `.` `:` `...` and the quotation marks), one paragraph or one speaker turn per paragraph, and the footnotes below it.
+- Leave out the pencil notes of the learner.
+- Mark every letter or vowel mark you are unsure of and ask about it. Show the learner the text and wait for their go before you write the file.
+
+Commit the text on its own (step 7).
+
+### 3. Transcribe the words and let the learner check
+
+Read the photos of the words and show the transcription as a table per group: Arabic with all vowel marks, in book order, and the picture you will use for every row. Reading vowel marks from a photo is error-prone: mark every word you are unsure of and ask. Wait for the learner's go before you write the files.
+
+### 4. Pictures
 
 - Cut each drawing out of the photographed page and save it as JPEG, about 240 px wide, a few tens of KB, with an English kebab-case name (`open.jpg`, `take-off-clothes.jpg`). `sips` can crop and convert.
 - Check `ls ../../levels/<level>/pictures/book` first: never reuse a file name for different content.
@@ -59,24 +70,18 @@ Read the photos and show the transcription as a table per group: Arabic with all
 - Supplied SVG drawings: check them for `<script`, `on…=` attributes and external references before you copy them.
 - A word without a drawing gets an empty cell. Give the learner the list of words without a picture. Never invent a picture.
 
-### 4. Translations (draft, then approval)
+### 5. Meanings, based on the text (draft, then approval)
 
-Every noun, pair and verb needs a translation in all seven columns (nl, en, bs, fr, ru, nb, sv). Write a proposal table and let the learner approve or change it before it goes in a file. The learner is the content editor: you do not settle open points yourself.
+Every noun, pair and verb needs a translation in all seven columns (nl, en, bs, fr, ru, nb, sv). The meaning is the meaning in the reading text of the chapter:
 
-### 5. Example sentences for the verbs (draft, then approval)
+- Find where the word occurs in the text (it is in `texts/chapter-NN.md`, stored now or in step 2). Translate it as it is used there. A word with several meanings gets the one the text uses, not the first one of a dictionary.
+- In the proposal table show for each word the part of the text it comes from, so the learner can see why you chose the meaning.
+- A word that does not occur in the text: say so in the proposal, give its common meaning and let the learner decide.
+- For a verb, take the example sentence from the text as well: the madi in the third person, all vowel marks, verb first, short (verb, subject and one more part), with its translations and the source `chapter N, page P`. When the text does not have the verb, write a simple sentence with words of the chapter and leave the source empty.
 
-Every verb needs one example sentence with its translations and source:
+Write the proposal and let the learner approve or change it before it goes in a file. The learner is the content editor: you do not settle open points yourself.
 
-- the madi in the third person, all vowel marks, verb first, short (verb, subject and one more part);
-- taken from the reading text of the chapter when it has the verb; otherwise written like that text; otherwise a simple own sentence with words of the chapter, with an empty source.
-
-Add it to the proposal of step 4. The learner approves before you write.
-
-### 6. Reading text (only when the learner asks)
-
-When the learner asks to store the reading text, write it to `texts/chapter-NN.md`: `# Chapter N: reading text (book pages P-Q)`, then the text as printed, one paragraph or one speaker turn per paragraph, with all vowel marks, and without pencil notes. Mark unsure places and ask about them.
-
-### 7. Write and verify
+### 6. Write and verify
 
 Write the rows into the chapter file, creating it from the layout above if it is new. Then check that every picture link in the level resolves:
 
@@ -96,24 +101,24 @@ PY
 
 Also check that each table row has as many cells as its header. For a new level, add it to the order of the levels in the skills `practice-words` and `get-context` ("The levels follow each other in this order") and in this file. Say what you checked and what you did not.
 
-### 8. Commit (never push)
+### 7. Commit (never push)
 
-One commit per group, staging only the files of that group. The plugin has no tests, so the checks of step 7 are the verification:
+First the text (when you wrote it), then one commit per group of words, staging only the files of that commit. The plugin has no tests, so the checks of step 6 are the verification:
 
 ```
 feat(arabic): add the nouns of group 5.1 of tamhidi
 
 Context: The learner supplied the photos of group 5.1.
-Solution: Add the nouns to chapter 5 of tamhidi and their pictures.
+Solution: Add the nouns to chapter 5 of tamhidi with meanings taken from the reading text, and their pictures.
 Alternatives: None.
 Verification: All picture links of the level resolve; the learner checked the vowel marks.
 ```
 
-Pictures and kept book photos go in the commit of their group. Reading texts go in their own commit. No agent attribution, no `Co-Authored-By`, no session links. Do not push: the learner pushes themselves, and nothing goes to `main` from here.
+Pictures go in the commit of their group. No agent attribution, no `Co-Authored-By`, no session links. Do not push: the learner pushes themselves, and nothing goes to `main` from here.
 
-### 9. Report
+### 8. Report
 
-Two or three lines: what was added (counts per type), which words have no picture, what you did not check, and that nothing is pushed.
+Two or three lines: what was added (the text yes or no, counts per type), which words have no picture, which words are not in the text, what you did not check, and that nothing is pushed.
 
 ## Do not
 
