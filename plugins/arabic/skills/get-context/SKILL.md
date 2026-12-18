@@ -16,7 +16,7 @@ There are two sources. The learner picks one by what they give you.
 - the words: `../../levels/<level>/words/chapter-NN.md`
 - the reading text: `../../levels/<level>/texts/chapter-NN.md`
 
-List the folders in `../../levels/` to see which levels exist. When there is one level, use it. When there are several and the learner did not name one, ask which level, once.
+List the folders in `../../levels/` to see which levels exist. When there is one level, use it. When there are several and the learner did not name one, ask which level, once. The levels follow each other in this order: `tamhidi`, then `level-1`. A level the learner names that has no folder yet is not stored: say so and, in get-context, offer their own photos.
 
 **Their own material.** The learner makes the context themselves: they send photos (or pasted text) of a reading text and of the word tables, for a chapter or level that is not stored or that comes from another book.
 

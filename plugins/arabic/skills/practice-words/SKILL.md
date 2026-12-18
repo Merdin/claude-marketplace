@@ -11,7 +11,7 @@ Talk in the language the learner writes in. Arabic is always written with all vo
 ## 1. Find the word list
 
 1. The word lists come with this plugin, one folder per level: `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Never ask the learner for a folder and never ask for access to one.
-2. List the folders in `../../levels/`. When there is one level, use it. When there are several and the learner did not name one, ask which level, once.
+2. List the folders in `../../levels/`. When there is one level, use it. When there are several and the learner did not name one, ask which level, once. The levels follow each other in this order: `tamhidi`, then `level-1`. A level the learner names that has no folder yet is not stored: say so and, in get-context, offer their own photos.
 3. Read the files of the chapters the learner wants to practise. Read only those files.
 4. Pictures are in `../../levels/<level>/pictures/` and are linked from the tables (`![name](../pictures/...)`, relative to the chapter file). Open a picture only when you use it in a question.
 
