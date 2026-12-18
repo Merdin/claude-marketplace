@@ -27,7 +27,7 @@ One message holds one word and nothing else: no number, no Arabic of the answer,
 
 **Opposites.** First dictate the first word of every pair, in the order of the table: the column `Word`, the right-hand column in the book. When that column is done, dictate the second word of every pair, in the same order: the column `Opposite`, the left-hand column in the book. Say each word in the learner's language, never in Arabic. Take it from the language column: the translation before the `↔` for the first words, after it for the second words. One word per message.
 
-**Verbs.** Say the Arabic madi, with all vowel marks, copied exactly from the list. Nothing else. The learner writes the whole row: the madi, the mudari, the amr, the masdar, the translation and a sentence with the verb. Say none of these yourself.
+**Verbs.** Say the Arabic madi, with all vowel marks and with its harf when the list gives one (`نَجَحَ فِي`), copied exactly from the list. Nothing else. The learner writes the whole row: the madi, the mudari, the amr, the masdar, the translation and a sentence with the verb. Say none of these yourself.
 
 ## 3. Moving on
 

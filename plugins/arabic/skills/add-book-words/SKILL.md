@@ -25,6 +25,7 @@ Copy the layout of an existing chapter, for example `../../levels/tamhidi/words/
 - **Nouns**: `Singular | Plural | nl | en | bs | fr | ru | nb | sv | Picture`. The language columns hold the translation of the singular, then ` / `, then the translation of the plural. Two plurals are separated by ` / `. A noun can have no plural (empty cell).
 - **Opposites**: `Word | Opposite | <languages> | Pictures`. The language columns hold the translation of the first word, then ` ↔ `, then the translation of the opposite. The pictures of both words stand in one cell. Some pairs are verbs.
 - **Verbs**: `Madi | Mudari | Amr | Masdar | <languages> | Picture`. The amr holds the form for a man and for a woman separated by ` / `.
+- **Harf**: when the photo shows a verb with its harf (بِ, فِي, عَنْ, إِلَى, عَلَى, مِنْ …), the harf always goes into the list, after the madi in the same cell: `نَجَحَ فِي`, `سَأَلَ عَنْ`, `نَصَحَ بِ`. The same in the table of opposites (`نَجَحَ فِي | فَشِلَ فِي`). Never leave a harf out that the photo has, and never add one that it does not have.
 - Below the verbs: `### Example sentences`, a table `Madi | Sentence | Source | <languages>`. The source is `chapter N, page P` or empty for an own sentence.
 - Keep the order of the book. Where a page has two tables, the right one comes first.
 - Copy the vowel marks exactly as printed. Leave out pencil notes of the learner, except a plural that only exists as a pencil note, when the learner says so.
@@ -61,7 +62,7 @@ Commit the text on its own (step 7), together with the photos of the text.
 
 ### 3. Transcribe the words and let the learner check
 
-Read the photos of the words and show the transcription as a table per group: Arabic with all vowel marks, in book order, and the picture you will use for every row. Reading vowel marks from a photo is error-prone: mark every word you are unsure of and ask. Wait for the learner's go before you write the files.
+Read the photos of the words and show the transcription as a table per group: Arabic with all vowel marks and every harf that the photo gives with a verb, in book order, and the picture you will use for every row. Reading vowel marks from a photo is error-prone: mark every word you are unsure of and ask. Wait for the learner's go before you write the files.
 
 ### 4. Pictures
 
@@ -78,6 +79,7 @@ Every noun, pair and verb needs a translation in all seven columns (nl, en, bs, 
 - Find where the word occurs in the text (it is in `texts/chapter-NN.md`, stored now or in step 2). Translate it as it is used there. A word with several meanings gets the one the text uses, not the first one of a dictionary.
 - In the proposal table show for each word the part of the text it comes from, so the learner can see why you chose the meaning.
 - A word that does not occur in the text: say so in the proposal, give its common meaning and let the learner decide.
+- A verb with a harf is translated with the meaning the harf gives it (نَجَحَ فِي: slagen voor), and its example sentence must use the harf (نَجَحَ مَحْمُودٌ فِي الِامْتِحَانِ). In the sentence the harf may stand apart from the verb. When the sentence in the text, or a sentence you shortened, has no harf, say so in the proposal and give a sentence that does use it.
 - For a verb, take the example sentence from the text as well: the madi in the third person, all vowel marks, verb first, short (verb, subject and one more part), with its translations and the source `chapter N, page P`. When the text does not have the verb, write a simple sentence with words of the chapter and leave the source empty.
 
 Write the proposal and let the learner approve or change it before it goes in a file. The learner is the content editor: you do not settle open points yourself.
