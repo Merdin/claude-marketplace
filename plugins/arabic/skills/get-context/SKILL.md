@@ -11,17 +11,19 @@ Talk in the language the learner writes in.
 
 There are two sources. The learner picks one by what they give you.
 
-**Stored chapters.** The book of the learner is stored with this skill, relative to the base directory of this skill (the folder that holds this file):
+**Stored chapters.** The levels of the learner's book are stored with this plugin, one folder per level, relative to the base directory of this skill (the folder that holds this file). The first level is `tamhidi`:
 
-- the words: `../practice-words/words/chapter-NN.md`
-- the reading text: `texts/chapter-NN.md`
+- the words: `../../levels/<level>/words/chapter-NN.md`
+- the reading text: `../../levels/<level>/texts/chapter-NN.md`
+
+List the folders in `../../levels/` to see which levels exist. When there is one level, use it. When there are several and the learner did not name one, ask which level, once.
 
 **Their own material.** The learner makes the context themselves: they send photos (or pasted text) of a reading text and of the word tables, for a chapter or level that is not stored or that comes from another book.
 
 Choosing:
 
-- Arguments name chapters (`7`, `7 en 9`, `7-11`; a range is every stored chapter from the first up to and including the last): use the stored chapters.
-- A chapter or level that is not stored: say so, name the stored chapters, and offer the second source: ask for photos of the text and of the words.
+- Arguments name chapters (`7`, `7 en 9`, `7-11`; a range is every stored chapter from the first up to and including the last), optionally with a level (`tamhidi 7`): use the stored chapters.
+- A chapter or level that is not stored: say so, name the stored levels and chapters, and offer the second source: ask for photos of the text and of the words.
 - No arguments and no photos: ask which chapter, or whether they want to send photos, and wait.
 - Photos or text in the message: use the second source, whatever the arguments say.
 
@@ -31,7 +33,7 @@ Never ask the learner for a folder or for access to one.
 
 **Stored chapters.** Read the word file and the text file of each chosen chapter, and only those. Then answer with one short message and nothing else, for example:
 
-> Hoofdstuk 7 geladen: tekst, X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
+> Tamhidi, hoofdstuk 7 geladen: tekst, X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
 
 Count the rows of the tables. Do not print the tables or the text and do not start an exercise.
 
