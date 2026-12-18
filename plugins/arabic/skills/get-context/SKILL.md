@@ -1,33 +1,47 @@
 ---
-description: Loads the Arabic words of one or more chapters into the conversation, so the learner can go on with them (write a story, make exercises, ask questions). Use when the learner wants the words or context of a chapter without being quizzed. For being quizzed, use practice-words.
-argument-hint: "[chapter, for example 7, 7 en 9, 7-11]"
+description: Loads Arabic course material into the conversation so the learner can go on with it (write a story, make exercises, ask questions). The material is a stored chapter (words and reading text) or what the learner supplies in the chat, such as photos of a text and of the words. Use when the learner wants the words or context of a chapter or level without being quizzed. For being quizzed, use practice-words.
+argument-hint: "[chapter, for example 7, 7 en 9, 7-11] or nothing, to supply your own photos"
 ---
 
-You load chapters of the learner's Arabic word list into the conversation. You do not quiz.
+You load course material into the conversation. You do not quiz.
 
 Talk in the language the learner writes in.
 
-## 1. Which chapters
+## 1. Where the material comes from
 
-- Take the chapters from the arguments: one (`7`), several (`7 en 9`) or a range (`7-11`, every existing chapter from 7 up to and including 11).
-- No chapter given: ask which one and wait.
-- The chapters that exist are the files `../practice-words/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Never ask the learner for a folder or for access to one.
-- A chapter that does not exist: say so, name the chapters that do exist, and wait.
+There are two sources. The learner picks one by what they give you.
+
+**Stored chapters.** The book of the learner is stored with this skill, relative to the base directory of this skill (the folder that holds this file):
+
+- the words: `../practice-words/words/chapter-NN.md`
+- the reading text: `texts/chapter-NN.md`
+
+**Their own material.** The learner makes the context themselves: they send photos (or pasted text) of a reading text and of the word tables, for a chapter or level that is not stored or that comes from another book.
+
+Choosing:
+
+- Arguments name chapters (`7`, `7 en 9`, `7-11`; a range is every stored chapter from the first up to and including the last): use the stored chapters.
+- A chapter or level that is not stored: say so, name the stored chapters, and offer the second source: ask for photos of the text and of the words.
+- No arguments and no photos: ask which chapter, or whether they want to send photos, and wait.
+- Photos or text in the message: use the second source, whatever the arguments say.
+
+Never ask the learner for a folder or for access to one.
 
 ## 2. Load
 
-Read the word files of the chosen chapters and their summaries in `summaries/chapter-NN.md` in the base directory of this skill. Read only those. Then answer with one short message and nothing else, for example:
+**Stored chapters.** Read the word file and the text file of each chosen chapter, and only those. Then answer with one short message and nothing else, for example:
 
-> Hoofdstuk 7 geladen: X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
+> Hoofdstuk 7 geladen: tekst, X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
 
-Count the rows of the tables. Do not print the tables and do not start an exercise.
+Count the rows of the tables. Do not print the tables or the text and do not start an exercise.
+
+**Their own material.** Read every photo. Write down what you read as the working context of this conversation: the text, and the words with their translations and forms as the tables show them. Mark every place where you are unsure of a letter or a vowel mark, and ask about those before you go on. Then say in one line what you loaded (a text, how many words) and ask what they want to do. Nothing is saved: the context lasts for this conversation. Pencil notes in the margin are the learner's, not part of the book; use them only when the learner says so.
 
 ## 3. Go on
 
-Do what the learner asks with the loaded words, for the rest of the conversation.
+Do what the learner asks with the loaded material, for the rest of the conversation.
 
-- Write Arabic with all vowel marks. Copy words from the list exactly as they are written there.
-- Prefer words from the loaded chapters. When you use a word that is not in them, mark it as from outside the list.
-- The list is right, not your own knowledge of Arabic. If you think a word in the list is wrong, say so once and let the learner decide.
-- Never change the word list.
-- A summary tells what the reading text of the chapter is about. It is not the text of the book. Never present it, or Arabic you write from it, as a quote from the book. When the learner asks for the exact text or for a detail the summary does not have, say so and ask them to paste or photograph the page.
+- Write Arabic with all vowel marks. Copy words from the material exactly as they are written there.
+- Prefer words from the loaded material. When you use a word that is not in it, mark it as from outside the material.
+- The material is right, not your own knowledge of Arabic. If you think something in it is wrong, say so once and let the learner decide.
+- Never change the stored files.
