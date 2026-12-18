@@ -13,6 +13,7 @@ Paths are relative to the base directory of this skill (the folder that holds th
 - `../../levels/<level>/words/chapter-NN.md`: the words of a chapter, `NN` with two digits.
 - `../../levels/<level>/pictures/`: pictures. Drawings cut from the book go in `book/`, as `../pictures/book/<name>.jpg` in the tables. Supplied SVG drawings go in the `pictures/` folder itself.
 - `../../levels/<level>/texts/chapter-NN.md`: the reading text of a chapter (see step 2).
+- `../../levels/<level>/book-pages/chapter-NN/` and `book-texts/chapter-NN/`: the photos of the word tables and of the reading text, kept as the source to check vowel marks against. Name them `page-PPP.jpg` after the page number of the book.
 
 Level folders are `tamhidi` and `level-1`, in that order. The first words of a new level create its folder.
 
@@ -56,7 +57,7 @@ Write the whole text to `texts/chapter-NN.md`:
 - Leave out the pencil notes of the learner.
 - Mark every letter or vowel mark you are unsure of and ask about it. Show the learner the text and wait for their go before you write the file.
 
-Commit the text on its own (step 7).
+Commit the text on its own (step 7), together with the photos of the text.
 
 ### 3. Transcribe the words and let the learner check
 
@@ -114,7 +115,7 @@ Alternatives: None.
 Verification: All picture links of the level resolve; the learner checked the vowel marks.
 ```
 
-Pictures go in the commit of their group. No agent attribution, no `Co-Authored-By`, no session links. Do not push: the learner pushes themselves, and nothing goes to `main` from here.
+Pictures go in the commit of their group, and so do the photos of the word tables. Keep every photo the learner supplied as a file in `book-pages/` or `book-texts/`. When a photo was only pasted into the chat and is not a file, ask the learner for the file; when they cannot give it, go on without it and say so in the report. No agent attribution, no `Co-Authored-By`, no session links. Do not push: the learner pushes themselves, and nothing goes to `main` from here.
 
 ### 8. Report
 
