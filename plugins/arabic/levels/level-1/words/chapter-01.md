@@ -37,3 +37,53 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | الْمَدْرَسَةُ الثَّانَوِيَّةُ | الْمَدَارِسُ الثَّانَوِيَّةُ | middelbare school / middelbare scholen | high school / high schools | srednja škola / srednje škole | lycée / lycées | старшая школа / старшие школы | videregående skole / videregående skoler | gymnasium / gymnasier |  |
 | الْمَدْرَسَةُ الْإِعْدَادِيَّةُ | الْمَدَارِسُ الْإِعْدَادِيَّةُ | onderbouwschool / onderbouwscholen | middle school / middle schools | pripremna škola / pripremne škole | collège / collèges | средняя школа / средние школы | ungdomsskole / ungdomsskoler | högstadieskola / högstadieskolor |  |
 | الْمَدْرَسَةُ الِابْتِدَائِيَّةُ | الْمَدَارِسُ الِابْتِدَائِيَّةُ | basisschool / basisscholen | primary school / primary schools | osnovna škola / osnovne škole | école primaire / écoles primaires | начальная школа / начальные школы | barneskole / barneskoler | lågstadieskola / lågstadieskolor |  |
+
+## Verbs
+
+| Madi | Mudari | Amr | Masdar | nl | en | bs | fr | ru | nb | sv | Picture |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| عَاشَ | يَعِيشُ | عِشْ / عِيشِي | عَيْشًا - عِيشَةً | hij leefde | he lived | živio je | il a vécu | он жил | han levde | han levde |  |
+| سَكَنَ | يَسْكُنُ | اُسْكُنْ / اُسْكُنِي | سَكَنًا - سُكْنَى | hij woonde | he lived | stanovao je | il a habité | он жил | han bodde | han bodde |  |
+| دَرَسَ | يَدْرُسُ | اُدْرُسْ / اُدْرُسِي | دَرْسًا - دِرَاسَةً | hij studeerde | he studied | učio je | il a étudié | он учился | han studerte | han studerade |  |
+| اِسْتَيْقَظَ | يَسْتَيْقِظُ | اِسْتَيْقِظْ / اِسْتَيْقِظِي | اِسْتِيقَاظًا | hij werd wakker | he woke up | probudio se | il s'est réveillé | он проснулся | han våknet | han vaknade |  |
+| تَوَضَّأَ | يَتَوَضَّأُ | تَوَضَّأْ / تَوَضَّئِي | تَوَضُّؤًا - وُضُوءًا | hij verrichtte de wudoe | he performed ablution | uzeo je abdest | il a fait ses ablutions | он совершил омовение | han tok wudu | han tog wudu |  |
+| صَلَّى | يُصَلِّي | صَلِّ / صَلِّي | صَلَاةً | hij bad | he prayed | klanjao je | il a prié | он молился | han ba | han bad | ![pray](../pictures/book/pray.jpg) |
+| ذَهَبَ | يَذْهَبُ | اِذْهَبْ / اِذْهَبِي | ذَهَابًا | hij ging | he went | otišao je | il est allé | он пошёл | han gikk | han gick |  |
+| عَادَ | يَعُودُ | عُدْ / عُودِي | عَوْدًا - عَوْدَةً | hij keerde terug | he returned | vratio se | il est revenu | он вернулся | han kom tilbake | han kom tillbaka |  |
+| جَهَّزَ | يُجَهِّزُ | جَهِّزْ / جَهِّزِي | تَجْهِيزًا | hij maakte klaar | he prepared | pripremio je | il a préparé | он приготовил | han gjorde klar | han gjorde i ordning |  |
+| وَضَعَ | يَضَعُ | ضَعْ / ضَعِي | وَضْعًا | hij legde | he put | stavio je | il a posé | он положил | han la | han lade |  |
+| أَعَدَّ | يُعِدُّ | أَعِدَّ / أَعِدِّي | إِعْدَادًا | hij bereidde | he prepared | spremio je | il a préparé | он приготовил | han tilberedte | han tillagade |  |
+| سَاعَدَ | يُسَاعِدُ | سَاعِدْ / سَاعِدِي | مُسَاعَدَةً | hij hielp | he helped | pomogao je | il a aidé | он помог | han hjalp | han hjälpte |  |
+| أَحَبَّ | يُحِبُّ | أَحْبِبْ / أَحِبِّي | إِحْبَابًا | hij hield van | he loved | volio je | il a aimé | он любил | han elsket | han älskade |  |
+| تَنَاوَلَ | يَتَنَاوَلُ | تَنَاوَلْ / تَنَاوَلِي | تَنَاوُلًا | hij at | he ate | jeo je | il a mangé | он поел | han spiste | han åt |  |
+| شَرِبَ | يَشْرَبُ | اِشْرَبْ / اِشْرَبِي | شُرْبًا | hij dronk | he drank | pio je | il a bu | он выпил | han drakk | han drack |  |
+| أَتَى | يَأْتِي | اِئْتِ - اِيتِ / اِئْتِي | إِتْيَانًا - أَتْيًا | hij kwam | he came | došao je | il est venu | он пришёл | han kom | han kom |  |
+| أَرَادَ | يُرِيدُ | أَرِدْ / أَرِيدِي | إِرَادَةً | hij wilde | he wanted | htio je | il a voulu | он хотел | han ville | han ville |  |
+| زَارَ | يَزُورُ | زُرْ / زُورِي | زِيَارَةً | hij bezocht | he visited | posjetio je | il a rendu visite | он посетил | han besøkte | han besökte |  |
+| سَلَّمَ | يُسَلِّمُ | سَلِّمْ / سَلِّمِي | تَسْلِيمًا | hij groette | he greeted | pozdravio je | il a salué | он поприветствовал | han hilste | han hälsade |  |
+
+### Example sentences
+
+Source is the page of the book text the sentence comes from; empty means an own sentence.
+
+| Madi | Sentence | Source | nl | en | bs | fr | ru | nb | sv |
+|---|---|---|---|---|---|---|---|---|---|
+| عَاشَ | عَاشَ عُمَرُ فِي الْقَاهِرَةِ |  | Omar leefde in Caïro. | Omar lived in Cairo. | Omer je živio u Kairu. | Omar a vécu au Caire. | Омар жил в Каире. | Omar levde i Kairo. | Omar levde i Kairo. |
+| سَكَنَ | سَكَنَ عُمَرُ مَعَ أُسْرَتِهِ |  | Omar woonde bij zijn gezin. | Omar lived with his family. | Omer je stanovao sa svojom porodicom. | Omar a habité avec sa famille. | Омар жил со своей семьёй. | Omar bodde sammen med familien sin. | Omar bodde med sin familj. |
+| دَرَسَ | دَرَسَ أُسَامَةُ فِي الْمَدْرَسَةِ |  | Oesama studeerde op school. | Usama studied at school. | Usama je učio u školi. | Oussama a étudié à l'école. | Усама учился в школе. | Usama studerte på skolen. | Usama studerade i skolan. |
+| اِسْتَيْقَظَ | اِسْتَيْقَظَتِ الْأُسْرَةُ مُبَكِّرًا | chapter 1 | Het gezin werd vroeg wakker. | The family woke up early. | Porodica se rano probudila. | La famille s'est réveillée tôt. | Семья рано проснулась. | Familien våknet tidlig. | Familjen vaknade tidigt. |
+| تَوَضَّأَ | تَوَضَّأَ الْجَمِيعُ لِصَلَاةِ الْفَجْرِ | chapter 1 | Iedereen verrichtte de wudoe voor het fajr-gebed. | Everyone performed ablution for the Fajr prayer. | Svi su uzeli abdest za sabah-namaz. | Tout le monde a fait ses ablutions pour la prière du Fajr. | Все совершили омовение для утренней молитвы. | Alle tok wudu til fajr-bønnen. | Alla tog wudu inför fajr-bönen. |
+| صَلَّى | صَلَّتِ الْأُمُّ وَمَرْيَمُ | chapter 1 | De moeder en Maryam baden. | The mother and Maryam prayed. | Majka i Merjem su klanjale. | La mère et Maryam ont prié. | Мать и Марьям помолились. | Moren og Maryam ba. | Mamman och Maryam bad. |
+| ذَهَبَ | ذَهَبَ الْأَبُ إِلَى الْمَسْجِدِ | chapter 1 | De vader ging naar de moskee. | The father went to the mosque. | Otac je otišao u džamiju. | Le père est allé à la mosquée. | Отец пошёл в мечеть. | Faren gikk til moskeen. | Pappan gick till moskén. |
+| عَادَ | عَادَ الْأَبُ مِنَ الْمَسْجِدِ | chapter 1 | De vader keerde terug van de moskee. | The father returned from the mosque. | Otac se vratio iz džamije. | Le père est revenu de la mosquée. | Отец вернулся из мечети. | Faren kom tilbake fra moskeen. | Pappan kom tillbaka från moskén. |
+| جَهَّزَ | جَهَّزَ مُحَمَّدٌ الْإِفْطَارَ |  | Mohammed maakte het ontbijt klaar. | Muhammad prepared breakfast. | Muhamed je pripremio doručak. | Mohammed a préparé le petit-déjeuner. | Мухаммад приготовил завтрак. | Muhammad gjorde klar frokosten. | Muhammad gjorde i ordning frukosten. |
+| وَضَعَ | وَضَعَ مُحَمَّدٌ الْمِلْعَقَةَ |  | Mohammed legde de lepel neer. | Muhammad put down the spoon. | Muhamed je stavio kašiku. | Mohammed a posé la cuillère. | Мухаммад положил ложку. | Muhammad la fra seg skjeen. | Muhammad lade ner skeden. |
+| أَعَدَّ | أَعَدَّ عُمَرُ الطَّعَامَ |  | Omar bereidde het eten. | Omar prepared the food. | Omer je spremio hranu. | Omar a préparé la nourriture. | Омар приготовил еду. | Omar tilberedte maten. | Omar tillagade maten. |
+| سَاعَدَ | سَاعَدَ أُسَامَةُ أُمَّهُ |  | Oesama hielp zijn moeder. | Usama helped his mother. | Usama je pomogao svojoj majci. | Oussama a aidé sa mère. | Усама помог своей матери. | Usama hjalp moren sin. | Usama hjälpte sin mamma. |
+| أَحَبَّ | أَحَبَّ أُسَامَةُ الْفُولَ |  | Oesama hield van tuinbonen. | Usama loved fava beans. | Usama je volio bob. | Oussama a aimé les fèves. | Усама любил бобы. | Usama elsket bønner. | Usama älskade bondbönor. |
+| تَنَاوَلَ | تَنَاوَلَتِ الْأُسْرَةُ الْإِفْطَارَ | chapter 1 | Het gezin at het ontbijt. | The family ate breakfast. | Porodica je jela doručak. | La famille a mangé le petit-déjeuner. | Семья съела завтрак. | Familien spiste frokost. | Familjen åt frukost. |
+| شَرِبَ | شَرِبَ الْأَوْلَادُ اللَّبَنَ | chapter 1 | De kinderen dronken de melk. | The children drank the milk. | Djeca su pila mlijeko. | Les enfants ont bu le lait. | Дети выпили молоко. | Barna drakk melken. | Barnen drack mjölken. |
+| أَتَى | أَتَى أُسَامَةُ مَعَ أَبِيهِ |  | Oesama kwam met zijn vader mee. | Usama came with his father. | Usama je došao sa svojim ocem. | Oussama est venu avec son père. | Усама пришёл со своим отцом. | Usama kom sammen med faren sin. | Usama kom med sin pappa. |
+| أَرَادَ | أَرَادَ أُسَامَةُ الْفُولَ |  | Oesama wilde de tuinbonen. | Usama wanted the fava beans. | Usama je htio bob. | Oussama a voulu les fèves. | Усама хотел бобы. | Usama ville ha bønnene. | Usama ville ha bondbönorna. |
+| زَارَ | زَارَ عُمَرُ الْمَرِيضَ |  | Omar bezocht de zieke. | Omar visited the sick person. | Omer je posjetio bolesnika. | Omar a rendu visite au malade. | Омар навестил больного. | Omar besøkte den syke. | Omar besökte den sjuke. |
+| سَلَّمَ | سَلَّمَتِ الْأُمُّ عَلَى الْأَبِ | chapter 1 | De moeder groette de vader. | The mother greeted the father. | Majka je pozdravila oca. | La mère a salué le père. | Мать поприветствовала отца. | Moren hilste på faren. | Mamman hälsade på pappan. |
