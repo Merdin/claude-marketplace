@@ -35,7 +35,7 @@ Never ask the learner for a folder or for access to one.
 
 > Tamhidi, hoofdstuk 7 geladen: tekst, X naamwoorden, Y tegenstellingen, Z werkwoorden. Wat wil je doen?
 
-Count the rows of the tables. Do not print the tables or the text and do not start an exercise.
+Count the rows of the tables. Name the adjectives (bijvoeglijke naamwoorden) too when the chapter has them, and leave out a kind that it does not have. Do not print the tables or the text and do not start an exercise.
 
 **Their own material.** Read every photo. Write down what you read as the working context of this conversation: the text, and the words with their translations and forms as the tables show them. Mark every place where you are unsure of a letter or a vowel mark, and ask about those before you go on. Then say in one line what you loaded (a text, how many words) and ask what they want to do. Nothing is saved: the context lasts for this conversation. Pencil notes in the margin are the learner's, not part of the book; use them only when the learner says so.
 

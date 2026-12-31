@@ -1,5 +1,5 @@
 ---
-description: Adds a chapter of the book to the stored list of a level, from photos: the reading text (when it is not stored yet) and the words (nouns with plurals, pairs of opposites, verbs with their forms), with meanings based on the text, example sentences and pictures. Use when the learner wants to add a chapter or words of a level, sends photos of a book text or word table, or starts a new level.
+description: Adds a chapter of the book to the stored list of a level, from photos: the reading text (when it is not stored yet) and the words (nouns with plurals, adjectives with their feminine, pairs of opposites, verbs with their forms), with meanings based on the text, example sentences and pictures. Use when the learner wants to add a chapter or words of a level, sends photos of a book text or word table, or starts a new level.
 ---
 
 You add a chapter of the book to the word list that comes with this plugin. The learner gives you the level and the chapter number and takes photos of the reading text and of the words. The text comes first, because the meaning of every word is based on it. The learner gives you the keyboard for the files, the pictures and the commits. Nothing else changes.
@@ -21,8 +21,9 @@ Level folders are `muqaddima`, `tamhidi` and `level-1`, in that order. The first
 
 Copy the layout of an existing chapter, for example `../../levels/tamhidi/words/chapter-07.md`, and read it before you write. In short:
 
-- `# Chapter N`, then up to three sections, each a table: `## Nouns`, `## Opposites`, `## Verbs`. A chapter has at most one table of each. Group 5.1 and 5.2 of the book go into the same `## Nouns` table of chapter 5, in the order of the book.
+- `# Chapter N`, then up to four sections, each a table: `## Nouns`, `## Adjectives`, `## Opposites`, `## Verbs`. A chapter has at most one table of each. Group 5.1 and 5.2 of the book go into the same `## Nouns` table of chapter 5, in the order of the book.
 - **Nouns**: `Singular | Plural | nl | en | bs | fr | ru | nb | sv | Picture`. The language columns hold the translation of the singular, then ` / `, then the translation of the plural. Two plurals are separated by ` / `. A noun can have no plural (empty cell).
+- **Adjectives**: `Masculine | Feminine | nl | en | bs | fr | ru | nb | sv | Picture`, for words the book gives as masculine / feminine, such as the colours. The language columns hold the translation of the masculine and, only when the feminine is a different word, ` / ` and the translation of the feminine. An adjective that the book gives with its opposite stays in the opposites.
 - **Opposites**: `Word | Opposite | <languages> | Pictures`. The language columns hold the translation of the first word, then ` ↔ `, then the translation of the opposite. The pictures of both words stand in one cell. Some pairs are verbs.
 - **Verbs**: `Madi | Mudari | Amr | Masdar | <languages> | Picture`. The amr holds the form for a man and for a woman separated by ` / `.
 - **Harf**: when the photo shows a verb with its harf (بِ, فِي, عَنْ, إِلَى, عَلَى, مِنْ …), the harf always goes into the list, after the madi in the same cell: `نَجَحَ فِي`, `سَأَلَ عَنْ`, `نَصَحَ بِ`. The same in the table of opposites (`نَجَحَ فِي | فَشِلَ فِي`). Never leave a harf out that the photo has, and never add one that it does not have.
@@ -74,7 +75,7 @@ Read the photos of the words and show the transcription as a table per group: Ar
 
 ### 5. Meanings, based on the text (draft, then approval)
 
-Every noun, pair and verb needs a translation in all seven columns (nl, en, bs, fr, ru, nb, sv). The meaning is the meaning in the reading text of the chapter:
+Every noun, adjective, pair and verb needs a translation in all seven columns (nl, en, bs, fr, ru, nb, sv). The meaning is the meaning in the reading text of the chapter:
 
 - Find where the word occurs in the text (it is in `texts/chapter-NN.md`, stored now or in step 2). Translate it as it is used there. A word with several meanings gets the one the text uses, not the first one of a dictionary.
 - In the proposal table show for each word the part of the text it comes from, so the learner can see why you chose the meaning.

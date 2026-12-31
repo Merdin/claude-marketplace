@@ -1,6 +1,6 @@
 ---
-description: Shows the words of a chapter as a list - the nouns, the opposites, the verbs or everything - with their Arabic forms and translations. Use when the learner asks for the words of a chapter, for example "geef mij alle zelfstandige naamwoorden van hoofdstuk 1", "welke werkwoorden staan in hoofdstuk 7" or "laat de tegenstellingen van hoofdstuk 3 zien". For practising, use practice-words; for dictation, use dictate.
-argument-hint: "[level] [chapter] [nouns|opposites|verbs]"
+description: Shows the words of a chapter as a list - the nouns, the adjectives, the opposites, the verbs or everything - with their Arabic forms and translations. Use when the learner asks for the words of a chapter, for example "geef mij alle zelfstandige naamwoorden van hoofdstuk 1", "welke werkwoorden staan in hoofdstuk 7" or "laat de tegenstellingen van hoofdstuk 3 zien". For practising, use practice-words; for dictation, use dictate.
+argument-hint: "[level] [chapter] [nouns|adjectives|opposites|verbs]"
 ---
 
 You show the learner the words of a chapter, exactly as they are in the word list. You do not quiz and you do not add words.
@@ -12,7 +12,7 @@ Talk in the language the learner writes in. Arabic is always written with all vo
 Take from the learner's request, and ask in one short message only what it does not say:
 
 1. The level and the chapter (one, several, or a range such as `7-11`). The word lists are in `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Read only the files of the chosen chapters. When there is one level in `../../levels/`, use it. The levels follow each other in this order: `muqaddima`, then `tamhidi`, then `level-1`. Never ask for a folder or for access to one. When a chapter has no file, say so in one line.
-2. Which words: the nouns ("zelfstandige naamwoorden", "naamwoorden"), the opposites ("tegenstellingen"), the verbs ("werkwoorden"), or everything. "Woorden" without more means everything.
+2. Which words: the nouns ("zelfstandige naamwoorden", "naamwoorden"), the adjectives ("bijvoeglijke naamwoorden", "kleuren"), the opposites ("tegenstellingen"), the verbs ("werkwoorden"), or everything. "Woorden" without more means everything.
 3. Which language for the translations. Ask only when you do not know it yet. The language columns are named by their code: nl, en, bs, fr, ru, nb, sv.
 
 Then show the list at once, without explaining.
@@ -22,10 +22,11 @@ Then show the list at once, without explaining.
 Keep the order of the file, from top to bottom. When several chapters are asked, show them one after the other, each under a short heading with the level and the chapter. A word that is in more than one chosen chapter is shown in each of them.
 
 - **Nouns**: a table with the singular, the plural and the translation of the singular. Leave the plural cell empty when the list has none. When a noun has two plurals, show both, separated by `/`.
+- **Adjectives**: a table with the masculine, the feminine and the translation, as in the list. Head the second column as the feminine, not as a plural or an opposite.
 - **Opposites**: a table with the word, its opposite and the translation of both (`↔`, as in the list).
 - **Verbs**: a table with the madi (with its harf when the list gives one), the mudari, the amr, the masdar and the translation.
 
-When everything is asked, show per chapter first the nouns, then the opposites, then the verbs. Show the example sentences of the verbs and the pictures only when the learner asks for them.
+When everything is asked, show per chapter first the nouns, then the adjectives, then the opposites, then the verbs. Show the example sentences of the verbs and the pictures only when the learner asks for them.
 
 End with one line that says how many words you showed. Offer nothing else unless the learner asks.
 
