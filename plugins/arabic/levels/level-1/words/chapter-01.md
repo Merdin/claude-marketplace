@@ -37,6 +37,41 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | الْمَدْرَسَةُ الثَّانَوِيَّةُ | الْمَدَارِسُ الثَّانَوِيَّةُ | middelbare school / middelbare scholen | high school / high schools | srednja škola / srednje škole | lycée / lycées | старшая школа / старшие школы | videregående skole / videregående skoler | gymnasium / gymnasier |  |
 | الْمَدْرَسَةُ الْإِعْدَادِيَّةُ | الْمَدَارِسُ الْإِعْدَادِيَّةُ | onderbouwschool / onderbouwscholen | middle school / middle schools | pripremna škola / pripremne škole | collège / collèges | средняя школа / средние школы | ungdomsskole / ungdomsskoler | högstadieskola / högstadieskolor |  |
 | الْمَدْرَسَةُ الِابْتِدَائِيَّةُ | الْمَدَارِسُ الِابْتِدَائِيَّةُ | basisschool / basisscholen | primary school / primary schools | osnovna škola / osnovne škole | école primaire / écoles primaires | начальная школа / начальные школы | barneskole / barneskoler | lågstadieskola / lågstadieskolor |  |
+| مُدَرِّسَةٌ | مُدَرِّسَاتٌ | lerares / leraressen | female teacher / female teachers | učiteljica / učiteljice | enseignante / enseignantes | учительница / учительницы | lærerinne / lærerinner | lärarinna / lärarinnor |  |
+| اِبْنٌ | أَبْنَاءٌ | zoon / zonen | son / sons | sin / sinovi | fils / fils | сын / сыновья | sønn / sønner | son / söner |  |
+| وَلَدٌ | أَوْلَادٌ | kind / kinderen | child / children | dijete / djeca | enfant / enfants | ребёнок / дети | barn / barn | barn / barn |  |
+| صَلَاةٌ | صَلَوَاتٌ | gebed / gebeden | prayer / prayers | molitva / molitve | prière / prières | молитва / молитвы | bønn / bønner | bön / böner | ![pray](../pictures/book/pray.jpg) |
+| أُمٌّ | أُمَّهَاتٌ | moeder / moeders | mother / mothers | majka / majke | mère / mères | мать / матери | mor / mødre | mor / mödrar |  |
+| عَمَلٌ | أَعْمَالٌ | werk / werkzaamheden | work / jobs | posao / poslovi | travail / travaux | работа / работы | jobb / jobber | arbete / arbeten |  |
+
+## Synonyms
+
+Each row is one word with its synonym. The language columns give the meaning the two share.
+
+| Word | Synonym | nl | en | bs | fr | ru | nb | sv |
+|---|---|---|---|---|---|---|---|---|
+| أُسْرَةٌ | عَائِلَةٌ | gezin, familie | family | porodica | famille | семья | familie | familj |
+| طَبِيبٌ | مُعَالِجٌ | dokter, behandelaar | doctor | doktor | médecin | врач | lege | läkare |
+| مُدَرِّسَةٌ | مُعَلِّمَةٌ | lerares | female teacher | učiteljica | enseignante | учительница | lærerinne | lärarinna |
+| إِجَازَةٌ | عُطْلَةٌ | vrije dag, vakantie | day off, holiday | slobodan dan, odmor | jour de congé, vacances | выходной, каникулы | fridag, ferie | ledig dag, semester |
+| مَرِيضٌ | سَقِيمٌ | ziek | sick | bolestan | malade | больной | syk | sjuk |
+| اِسْتَيْقَظَ | صَحَا | hij werd wakker | he woke up | probudio se | il s'est réveillé | он проснулся | han våknet | han vaknade |
+| جَهَّزَ | أَعَدَّ | hij maakte klaar | he prepared | pripremio je | il a préparé | он приготовил | han gjorde klar | han gjorde i ordning |
+| سَاعَدَ | عَاوَنَ | hij hielp | he helped | pomogao je | il a aidé | он помог | han hjalp | han hjälpte |
+
+## Opposites
+
+Each row is one pair. In the language columns the translation of the first word comes first, then the second.
+
+| Word | Opposite | nl | en | bs | fr | ru | nb | sv | Pictures |
+|---|---|---|---|---|---|---|---|---|---|
+| حَيَاةٌ | مَوْتٌ | leven ↔ dood | life ↔ death | život ↔ smrt | vie ↔ mort | жизнь ↔ смерть | liv ↔ død | liv ↔ död |  |
+| إِجَازَةٌ | عَمَلٌ | vrije dag ↔ werk | day off ↔ work | slobodan dan ↔ posao | jour de congé ↔ travail | выходной ↔ работа | fridag ↔ jobb | ledig dag ↔ arbete |  |
+| مَرِيضٌ | صَحِيحٌ / سَلِيمٌ | ziek ↔ gezond | sick ↔ healthy | bolestan ↔ zdrav | malade ↔ en bonne santé | больной ↔ здоровый | syk ↔ frisk | sjuk ↔ frisk |  |
+| اِسْتَيْقَظَ | نَامَ | hij werd wakker ↔ hij sliep | he woke up ↔ he slept | probudio se ↔ spavao je | il s'est réveillé ↔ il a dormi | он проснулся ↔ он спал | han våknet ↔ han sov | han vaknade ↔ han sov |  |
+| وَضَعَ | رَفَعَ | hij legde ↔ hij tilde op | he put ↔ he lifted | stavio je ↔ podigao je | il a posé ↔ il a soulevé | он положил ↔ он поднял | han la ↔ han løftet | han lade ↔ han lyfte |  |
+| أَحَبَّ | كَرِهَ | hij hield van ↔ hij hield niet van | he loved ↔ he disliked | volio je ↔ nije volio | il a aimé ↔ il n'aimait pas | он любил ↔ он не любил | han elsket ↔ han likte ikke | han älskade ↔ han tyckte inte om |  |
+| نَظَّفَ | وَسَّخَ | hij maakte schoon ↔ hij maakte vuil | he cleaned ↔ he made dirty | očistio je ↔ isprljao je | il a nettoyé ↔ il a sali | он убрал ↔ он испачкал | han vasket ↔ han skitnet til | han städade ↔ han smutsade ner |  |
 
 ## Verbs
 
@@ -61,6 +96,16 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | أَرَادَ | يُرِيدُ | أَرِدْ / أَرِيدِي | إِرَادَةً | hij wilde | he wanted | htio je | il a voulu | он хотел | han ville | han ville |  |
 | زَارَ | يَزُورُ | زُرْ / زُورِي | زِيَارَةً | hij bezocht | he visited | posjetio je | il a rendu visite | он посетил | han besøkte | han besökte |  |
 | سَلَّمَ | يُسَلِّمُ | سَلِّمْ / سَلِّمِي | تَسْلِيمًا | hij groette | he greeted | pozdravio je | il a salué | он поприветствовал | han hilste | han hälsade |  |
+| أَقَامَ | يُقِيمُ | أَقِمْ / أَقِيمِي | إِقَامَةً | hij verbleef | he stayed | boravio je | il a séjourné | он остановился | han oppholdt seg | han vistades |  |
+| صَحَا | يَصْحُو | اُصْحُ / اُصْحِي | صَحْوًا | hij werd wakker | he woke up | probudio se | il s'est réveillé | он проснулся | han våknet | han vaknade |  |
+| نَامَ | يَنَامُ | نَمْ / نَامِي | نَوْمًا | hij sliep | he slept | spavao je | il a dormi | он спал | han sov | han sov |  |
+| رَفَعَ | يَرْفَعُ | اِرْفَعْ / اِرْفَعِي | رَفْعًا | hij tilde op | he lifted | podigao je | il a soulevé | он поднял | han løftet | han lyfte |  |
+| عَاوَنَ | يُعَاوِنُ | عَاوِنْ / عَاوِنِي | مُعَاوَنَةً | hij hielp | he helped | pomogao je | il a aidé | он помог | han hjalp | han hjälpte |  |
+| كَرِهَ | يَكْرَهُ | اِكْرَهْ / اِكْرَهِي | كُرْهًا | hij hield niet van | he disliked | nije volio | il n'aimait pas | он не любил | han likte ikke | han tyckte inte om |  |
+| شَفَى | يَشْفِي | اِشْفِ / اِشْفِي | شِفَاءً | hij genas | he healed | izliječio je | il a guéri | он исцелил | han helbredet | han botade |  |
+| نَظَّفَ | يُنَظِّفُ | نَظِّفْ / نَظِّفِي | تَنْظِيفًا | hij maakte schoon | he cleaned | očistio je | il a nettoyé | он убрал | han vasket | han städade |  |
+| وَسَّخَ | يُوَسِّخُ | وَسِّخْ / وَسِّخِي | تَوْسِيخًا | hij maakte vuil | he made dirty | isprljao je | il a sali | он испачкал | han skitnet til | han smutsade ner |  |
+| رَتَّبَ | يُرَتِّبُ | رَتِّبْ / رَتِّبِي | تَرْتِيبًا | hij ruimde op | he tidied up | sredio je | il a rangé | он прибрал | han ryddet | han städade |  |
 
 ### Example sentences
 
@@ -87,3 +132,25 @@ Source is the page of the book text the sentence comes from; empty means an own 
 | أَرَادَ | أَرَادَ أُسَامَةُ الْفُولَ |  | Oesama wilde de tuinbonen. | Usama wanted the fava beans. | Usama je htio bob. | Oussama a voulu les fèves. | Усама хотел бобы. | Usama ville ha bønnene. | Usama ville ha bondbönorna. |
 | زَارَ | زَارَ عُمَرُ الْمَرِيضَ |  | Omar bezocht de zieke. | Omar visited the sick person. | Omer je posjetio bolesnika. | Omar a rendu visite au malade. | Омар навестил больного. | Omar besøkte den syke. | Omar besökte den sjuke. |
 | سَلَّمَ | سَلَّمَتِ الْأُمُّ عَلَى الْأَبِ | chapter 1 | De moeder groette de vader. | The mother greeted the father. | Majka je pozdravila oca. | La mère a salué le père. | Мать поприветствовала отца. | Moren hilste på faren. | Mamman hälsade på pappan. |
+| عَاشَ | يَعِيشُ فِي الْقَاهِرَةِ الْجَدِيدَةِ |  | Hij leeft in Nieuw-Caïro. | He lives in New Cairo. | On živi u Novom Kairu. | Il vit au Nouveau Caire. | Он живёт в Новом Каире. | Han lever i Nye Kairo. | Han lever i Nya Kairo. |
+| تَوَضَّأَ | تَوَضَّأْتُ قَبْلَ الصَّلَاةِ |  | Ik verrichtte de wudoe voor het gebed. | I performed ablution before the prayer. | Uzeo sam abdest prije namaza. | J'ai fait mes ablutions avant la prière. | Я совершил омовение перед молитвой. | Jeg tok wudu før bønnen. | Jag tog wudu före bönen. |
+| صَلَّى | نُصَلِّي فِي الْمَسْجِدِ |  | Wij bidden in de moskee. | We pray in the mosque. | Klanjamo u džamiji. | Nous prions à la mosquée. | Мы молимся в мечети. | Vi ber i moskeen. | Vi ber i moskén. |
+| عَادَ | يَعُودُ مُحَمَّدٌ إِلَى الْبَيْتِ ظُهْرًا |  | Mohammed keert 's middags terug naar huis. | Muhammad returns home at noon. | Muhamed se vraća kući u podne. | Mohammed rentre à la maison à midi. | Мухаммад возвращается домой в полдень. | Muhammad kommer hjem ved middagstid. | Muhammad kommer hem vid middagstid. |
+| جَهَّزَ | الْأُمُّ جَهَّزَتِ الطَّعَامَ |  | De moeder maakte het eten klaar. | The mother prepared the food. | Majka je pripremila hranu. | La mère a préparé la nourriture. | Мать приготовила еду. | Moren gjorde klar maten. | Mamman gjorde i ordning maten. |
+| أَعَدَّ | الْبِنْتُ أَعَدَّتِ الْمَائِدَةَ |  | Het meisje maakte de eettafel klaar. | The girl prepared the dining table. | Djevojčica je spremila trpezu. | La fille a préparé la table. | Девочка накрыла на стол. | Jenta gjorde klar spisebordet. | Flickan gjorde i ordning matbordet. |
+| وَضَعَ | وَضَعْتُ الشَّوْكَةَ عَلَى الْمَائِدَةِ |  | Ik legde de vork op de eettafel. | I put the fork on the dining table. | Stavio sam viljušku na trpezu. | J'ai posé la fourchette sur la table. | Я положил вилку на стол. | Jeg la gaffelen på spisebordet. | Jag lade gaffeln på matbordet. |
+| سَاعَدَ | سَاعَدَ مُحَمَّدٌ الْفُقَرَاءَ |  | Mohammed hielp de armen. | Muhammad helped the poor. | Muhamed je pomogao siromašnima. | Mohammed a aidé les pauvres. | Мухаммад помог бедным. | Muhammad hjalp de fattige. | Muhammad hjälpte de fattiga. |
+| أَحَبَّ | يُحِبُّ أُسَامَةُ الْفُولَ |  | Oesama houdt van tuinbonen. | Usama loves fava beans. | Usama voli bob. | Oussama aime les fèves. | Усама любит бобы. | Usama elsker bønner. | Usama älskar bondbönor. |
+| تَنَاوَلَ | تَنَاوَلْتُ الْإِفْطَارَ صَبَاحًا |  | Ik at 's ochtends het ontbijt. | I ate breakfast in the morning. | Jeo sam doručak ujutro. | J'ai mangé le petit-déjeuner le matin. | Я съел завтрак утром. | Jeg spiste frokost om morgenen. | Jag åt frukost på morgonen. |
+| أَتَى | أَتَى الْمُعَلِّمُ مُبَكِّرًا |  | De leraar kwam vroeg. | The teacher came early. | Učitelj je došao rano. | L'enseignant est venu tôt. | Учитель пришёл рано. | Læreren kom tidlig. | Läraren kom tidigt. |
+| زَارَ | تَزُورُ فَاطِمَةُ أُمَّهَا |  | Fatima bezoekt haar moeder. | Fatima visits her mother. | Fatima posjećuje svoju majku. | Fatima rend visite à sa mère. | Фатима навещает свою мать. | Fatima besøker moren sin. | Fatima besöker sin mamma. |
+| أَقَامَ | أَقَامَ عُمَرُ فِي الْقَاهِرَةِ |  | Omar verbleef in Caïro. | Omar stayed in Cairo. | Omer je boravio u Kairu. | Omar a séjourné au Caire. | Омар остановился в Каире. | Omar oppholdt seg i Kairo. | Omar vistades i Kairo. |
+| صَحَا | صَحَا الطِّفْلُ مُبَكِّرًا |  | Het kind werd vroeg wakker. | The child woke up early. | Dijete se rano probudilo. | L'enfant s'est réveillé tôt. | Ребёнок рано проснулся. | Barnet våknet tidlig. | Barnet vaknade tidigt. |
+| نَامَ | نَامَ الطِّفْلُ |  | Het kind sliep. | The child slept. | Dijete je spavalo. | L'enfant a dormi. | Ребёнок спал. | Barnet sov. | Barnet sov. |
+| رَفَعَ | رَفَعْتُ حَقِيبَتِي مِنَ الْأَرْضِ |  | Ik tilde mijn tas van de grond. | I lifted my bag from the ground. | Podigao sam svoju torbu s poda. | J'ai soulevé mon sac du sol. | Я поднял свою сумку с пола. | Jeg løftet vesken min fra gulvet. | Jag lyfte min väska från golvet. |
+| عَاوَنَ | يُعَاوِنُ الْمُسْلِمُ إِخْوَانَهُ |  | De moslim helpt zijn broeders. | The Muslim helps his brothers. | Musliman pomaže svojoj braći. | Le musulman aide ses frères. | Мусульманин помогает своим братьям. | Muslimen hjelper brødrene sine. | Muslimen hjälper sina bröder. |
+| كَرِهَ | يَكْرَهُ الشَّيْطَانُ الْخَيْرَ |  | De duivel houdt niet van het goede. | The devil dislikes what is good. | Šejtan ne voli dobro. | Le diable n'aime pas le bien. | Шайтан не любит добро. | Djevelen liker ikke det gode. | Djävulen tycker inte om det goda. |
+| شَفَى | يَشْفِي اللهُ الْمَرِيضَ |  | God geneest de zieke. | God heals the sick person. | Allah liječi bolesnika. | Dieu guérit le malade. | Аллах исцеляет больного. | Gud helbreder den syke. | Gud botar den sjuke. |
+| نَظَّفَ | نَظَّفَتِ الْبِنْتُ الْمَائِدَةَ |  | Het meisje maakte de eettafel schoon. | The girl cleaned the dining table. | Djevojčica je očistila trpezu. | La fille a nettoyé la table. | Девочка убрала стол. | Jenta vasket spisebordet. | Flickan städade matbordet. |
+| وَسَّخَ | وَسَّخَ الطِّفْلُ الْمَائِدَةَ |  | Het kind maakte de eettafel vuil. | The child made the dining table dirty. | Dijete je isprljalo trpezu. | L'enfant a sali la table. | Ребёнок испачкал стол. | Barnet skitnet til spisebordet. | Barnet smutsade ner matbordet. |
+| رَتَّبَ | رَتَّبَتِ الْأُمُّ الْبَيْتَ |  | De moeder ruimde het huis op. | The mother tidied up the house. | Majka je sredila kuću. | La mère a rangé la maison. | Мать прибрала дом. | Moren ryddet huset. | Mamman städade huset. |
