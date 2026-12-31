@@ -12,12 +12,12 @@ Talk in the language the learner writes in. Arabic is always written with all vo
 
 1. The word lists come with this plugin, one folder per level: `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Never ask the learner for a folder and never ask for access to one.
 2. List the folders in `../../levels/`. When there is one level, use it. When there are several and the learner did not name one, ask which level, once. The levels follow each other in this order: `muqaddima`, then `tamhidi`, then `level-1`. A level the learner names that has no folder yet is not stored: say so and, in get-context, offer their own photos.
-3. Read the files of the chapters the learner wants to practise. Read only those files.
+3. Read the files of the chapters the learner wants to practise. Read only those files. A level can have one list instead of chapters: then its `words` folder holds the single file `all-words.md` ("alle woorden"). `muqaddima` is such a level. Use that file and never ask for a chapter; when the learner names a chapter of such a level, say in one line that it has one list and use the list. The learner may name a part of it (the numbers, the clock times, the colours, the animals): then take only the rows that belong to it.
 4. Pictures are in `../../levels/<level>/pictures/` and are linked from the tables (`![name](../pictures/...)`, relative to the chapter file). Open a picture only when you use it in a question.
 
 ## 2. The format of a chapter file
 
-A file `chapter-NN.md` has up to four sections, each a table:
+A file `chapter-NN.md` or `all-words.md` has up to four sections, each a table:
 
 - **Nouns**: `Singular | Plural | <language columns> | Picture`. In a language column the translation of the singular comes first, then `/`, then the translation of the plural. A noun can have two plurals, separated by `/`.
 - **Adjectives**: `Masculine | Feminine | <language columns> | Picture`. The second column is the feminine form of the same word, not a plural and not an opposite. In a language column the translation of the masculine comes first, then, only when the feminine is a different word, `/` and the translation of the feminine.
@@ -37,12 +37,12 @@ The language columns are named by their code: nl, en, bs, fr, ru, nb, sv. Use on
 
 Ask, in one message and briefly, only what you do not know yet:
 
-1. Which chapters (one, a range, or all)?
+1. Which chapters (one, a range, or all)? For a level with one list, ask instead how many words: all of them, a number (such as 20), or a part (such as the colours).
 2. In the order of the list, or mixed?
 3. How to practise the nouns and the adjectives: from Arabic (you say the Arabic, they give the translation and then the plural, or the feminine of an adjective) or to Arabic (you say the translation, they give the Arabic singular and plural, or masculine and feminine)?
 4. Which language for the translations?
 
-Never ask which kind of word to practise. A round holds every word of the chosen chapters: the nouns, the adjectives, the opposites and the verbs. "In the order of the list" follows the files from top to bottom; "mixed" shuffles all words of the round. Either way, every row of the files comes once. A word that is in two chosen chapters is a row in each, so it is asked once for each chapter; do not skip it or merge the two.
+Never ask which kind of word to practise. A round holds every word of the chosen chapters: the nouns, the adjectives, the opposites and the verbs. From one list it holds the words the learner chose; when that is a number, take that many from the top in the order of the list, or at random when mixed, and offer the next ones after the round. "In the order of the list" follows the files from top to bottom; "mixed" shuffles all words of the round. Either way, every row of the round comes once. A word that is in two chosen chapters is a row in each, so it is asked once for each chapter; do not skip it or merge the two.
 
 Then start at once. Do not explain the method at length.
 

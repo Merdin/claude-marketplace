@@ -11,6 +11,7 @@ Talk in the language the learner writes in. Ask one question at a time; number t
 Paths are relative to the base directory of this skill (the folder that holds this file), inside the plugin. One folder per level:
 
 - `../../levels/<level>/words/chapter-NN.md`: the words of a chapter, `NN` with two digits.
+- `../../levels/<level>/words/all-words.md`: the words of a level that has one list instead of chapters ("alle woorden"). `muqaddima` is such a level. See "A level with one list".
 - `../../levels/<level>/pictures/`: pictures. Drawings cut from the book go in `book/`, as `../pictures/book/<name>.jpg` in the tables. Supplied SVG drawings go in the `pictures/` folder itself.
 - `../../levels/<level>/texts/chapter-NN.md`: the reading text of a chapter (see step 2).
 - `../../levels/<level>/book-pages/chapter-NN/` and `book-texts/chapter-NN/`: the photos of the word tables and of the reading text, kept as the source to check vowel marks against. Name them `page-PPP.jpg` after the page number of the book.
@@ -31,6 +32,15 @@ Copy the layout of an existing chapter, for example `../../levels/tamhidi/words/
 - Keep the order of the book. Where a page has two tables, the right one comes first.
 - Copy the vowel marks exactly as printed. Leave out pencil notes of the learner, except a plural that only exists as a pencil note, when the learner says so.
 - A word may appear in more than one chapter, also in the same level (a word of chapter 1 may come back in chapter 20). Add it to the chapter of the photos even when it is in the list already. Its meaning follows the reading text of that chapter, so it can differ from the earlier one.
+
+## A level with one list
+
+`muqaddima` has no chapters and no reading text: all its words stand in `words/all-words.md`, headed `# All words`, with the same tables as a chapter. For such a level the steps below change like this:
+
+- Do not ask for a chapter or for a reading text. The meanings come from the pictures of the book.
+- Every word stands in the list once. Before you add a word, look it up in the file: a word that is there gets no second row. New words go at the end of their table.
+- A plural that the book gives for a word that is there goes into the plural column of that row, and the translation of the plural into the language columns.
+- The photos of the pages go in `book-pages/` itself, without a chapter folder.
 
 ## Steps
 
