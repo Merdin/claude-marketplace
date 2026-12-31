@@ -14,7 +14,7 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | مَوْعِدٌ | مَوَاعِدُ | afspraak, tijdstip / afspraken, tijdstippen | appointment, appointed time / appointments, appointed times | termin, vrijeme / termini, vremena | rendez-vous, heure prévue / rendez-vous, heures prévues | назначенная встреча, назначенное время / назначенные встречи, назначенные сроки | avtale, tidspunkt / avtaler, tidspunkter | avtalad tid, tidpunkt / avtalade tider, tidpunkter |  |
 | مَطَارٌ | مَطَارَاتٌ | vliegveld / vliegvelden | airport / airports | aerodrom / aerodromi | aéroport / aéroports | аэропорт / аэропорты | flyplass / flyplasser | flygplats / flygplatser |  |
 | بَيْتٌ | بُيُوتٌ | huis / huizen | house / houses | kuća / kuće | maison / maisons | дом / дома | hus / hus | hus / hus |  |
-| اِبْنٌ | أَبْنَاءُ / بَنُونَ | zoon / zonen | son / sons | sin / sinovi | fils / fils | сын / сыновья | sønn / sønner | son / söner |  |
+| اِبْنٌ | أَبْنَاءٌ / بَنُونَ | zoon / zonen | son / sons | sin / sinovi | fils / fils | сын / сыновья | sønn / sønner | son / söner |  |
 | شَقَّةٌ | شُقَقٌ | appartement / appartementen | apartment / apartments | stan / stanovi | appartement / appartements | квартира / квартиры | leilighet / leiligheter | lägenhet / lägenheter |  |
 | مَرْكَزٌ | مَرَاكِزُ | centrum / centra | center / centers | centar / centri | centre / centres | центр / центры | senter / sentre | center / center |  |
 | شَارِعٌ | شَوَارِعُ | straat / straten | street / streets | ulica / ulice | rue / rues | улица / улицы | gate / gater | gata / gator |  |

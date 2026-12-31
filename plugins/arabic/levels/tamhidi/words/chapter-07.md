@@ -16,7 +16,7 @@ Columns after the Arabic: the translation of the singular / the translation of t
 | إِدَارَةٌ | إِدَارَاتٌ | administratie / administraties | administration / administrations | uprava / uprave | administration / administrations | администрация / администрации | administrasjon / administrasjoner | administration / administrationer | ![administration](../pictures/book/administration.jpg) |
 | اِمْتِحَانٌ | اِمْتِحَانَاتٌ | examen / examens | exam / exams | ispit / ispiti | examen / examens | экзамен / экзамены | eksamen / eksamener | prov / prov | ![exam](../pictures/exam.svg) |
 | مُسْتَوًى | مُسْتَوَيَاتٌ | niveau / niveaus | level / levels | nivo / nivoi | niveau / niveaux | уровень / уровни | nivå / nivåer | nivå / nivåer | ![level](../pictures/level.svg) |
-| اِسْمٌ | أَسْمَاءُ | naam / namen | name / names | ime / imena | nom / noms | имя / имена | navn / navn | namn / namn | ![name](../pictures/name.svg) |
+| اِسْمٌ | أَسْمَاءٌ | naam / namen | name / names | ime / imena | nom / noms | имя / имена | navn / navn | namn / namn | ![name](../pictures/name.svg) |
 | مَوْعِدٌ | مَوَاعِدُ | afspraak / afspraken | appointment / appointments | termin / termini | rendez-vous / rendez-vous | назначенное время / назначенные встречи | avtale / avtaler | tid / tider | ![appointment](../pictures/appointment.svg) |
 
 ## Opposites

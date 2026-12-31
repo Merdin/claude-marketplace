@@ -6,7 +6,7 @@ Columns after the Arabic: the translation of the singular / the translation of t
 
 | Singular | Plural | nl | en | bs | fr | ru | nb | sv | Picture |
 |---|---|---|---|---|---|---|---|---|---|
-| اِبْنٌ | أَبْنَاءُ | zoon / zonen | son / sons | sin / sinovi | fils / fils | сын / сыновья | sønn / sønner | son / söner | ![father-and-son](../pictures/book/father-and-son.jpg) |
+| اِبْنٌ | أَبْنَاءٌ | zoon / zonen | son / sons | sin / sinovi | fils / fils | сын / сыновья | sønn / sønner | son / söner | ![father-and-son](../pictures/book/father-and-son.jpg) |
 | وَلَدٌ | أَوْلَادٌ | jongen / jongens | boy / boys | dječak / dječaci | garçon / garçons | мальчик / мальчики | gutt / gutter | pojke / pojkar | ![father-and-son](../pictures/book/father-and-son.jpg) |
 | أَبٌ | آبَاءٌ | vader / vaders | father / fathers | otac / očevi | père / pères | отец / отцы | far / fedre | far / fäder | ![father](../pictures/book/father.jpg) |
 | أُمٌّ | أُمَّهَاتٌ | moeder / moeders | mother / mothers | majka / majke | mère / mères | мать / матери | mor / mødre | mor / mödrar | ![mother](../pictures/book/mother.jpg) |
