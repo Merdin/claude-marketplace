@@ -15,7 +15,7 @@ Paths are relative to the base directory of this skill (the folder that holds th
 - `../../levels/<level>/texts/chapter-NN.md`: the reading text of a chapter (see step 2).
 - `../../levels/<level>/book-pages/chapter-NN/` and `book-texts/chapter-NN/`: the photos of the word tables and of the reading text, kept as the source to check vowel marks against. Name them `page-PPP.jpg` after the page number of the book.
 
-Level folders are `tamhidi` and `level-1`, in that order. The first words of a new level create its folder.
+Level folders are `muqaddima`, `tamhidi` and `level-1`, in that order. The first words of a new level create its folder.
 
 ## The format of a chapter file
 

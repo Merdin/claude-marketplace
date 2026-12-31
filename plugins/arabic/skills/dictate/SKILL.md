@@ -11,7 +11,7 @@ Talk in the language the learner writes in.
 
 Ask, in one message and briefly, only what you do not know yet:
 
-1. The level and the chapter (one chapter, or several: they are dictated in the order given). The word lists are in `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Read only the files of the chosen chapters. When there is one level in `../../levels/`, use it. The levels follow each other in this order: `tamhidi`, then `level-1`. Never ask for a folder or for access to one.
+1. The level and the chapter (one chapter, or several: they are dictated in the order given). The word lists are in `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Read only the files of the chosen chapters. When there is one level in `../../levels/`, use it. The levels follow each other in this order: `muqaddima`, then `tamhidi`, then `level-1`. Never ask for a folder or for access to one.
 2. What to dictate: only the nouns, only the opposites, only the verbs, or everything.
 3. Which language for the nouns and the opposites. Ask this only when you do not know it yet and the learner dictates nouns or opposites.
 

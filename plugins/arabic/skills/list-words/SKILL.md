@@ -11,7 +11,7 @@ Talk in the language the learner writes in. Arabic is always written with all vo
 
 Take from the learner's request, and ask in one short message only what it does not say:
 
-1. The level and the chapter (one, several, or a range such as `7-11`). The word lists are in `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Read only the files of the chosen chapters. When there is one level in `../../levels/`, use it. The levels follow each other in this order: `tamhidi`, then `level-1`. Never ask for a folder or for access to one. When a chapter has no file, say so in one line.
+1. The level and the chapter (one, several, or a range such as `7-11`). The word lists are in `../../levels/<level>/words/chapter-NN.md`, relative to the base directory of this skill (the folder that holds this file). Read only the files of the chosen chapters. When there is one level in `../../levels/`, use it. The levels follow each other in this order: `muqaddima`, then `tamhidi`, then `level-1`. Never ask for a folder or for access to one. When a chapter has no file, say so in one line.
 2. Which words: the nouns ("zelfstandige naamwoorden", "naamwoorden"), the opposites ("tegenstellingen"), the verbs ("werkwoorden"), or everything. "Woorden" without more means everything.
 3. Which language for the translations. Ask only when you do not know it yet. The language columns are named by their code: nl, en, bs, fr, ru, nb, sv.
 
